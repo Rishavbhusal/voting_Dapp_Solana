@@ -1,0 +1,2244 @@
+2025/07/27-01:10:05.129615 261384 RocksDB version: 8.10.0
+2025/07/27-01:10:05.129703 261384 Compile date 2023-12-15 13:01:14
+2025/07/27-01:10:05.129727 261384 DB SUMMARY
+2025/07/27-01:10:05.129738 261384 Host name (Env):  LAPTOP-8EVFDTA9
+2025/07/27-01:10:05.129739 261384 DB Session ID:  9WIDQIV9BLOY6OA78I9U
+2025/07/27-01:10:05.129782 261384 SST files in test-ledger/rocksdb dir, Total Num: 0, files: 
+2025/07/27-01:10:05.129783 261384 Write Ahead Log file in test-ledger/rocksdb: 
+2025/07/27-01:10:05.129785 261384                         Options.error_if_exists: 0
+2025/07/27-01:10:05.129786 261384                       Options.create_if_missing: 1
+2025/07/27-01:10:05.129786 261384                         Options.paranoid_checks: 1
+2025/07/27-01:10:05.129787 261384             Options.flush_verify_memtable_count: 1
+2025/07/27-01:10:05.129787 261384          Options.compaction_verify_record_count: 1
+2025/07/27-01:10:05.129788 261384                               Options.track_and_verify_wals_in_manifest: 0
+2025/07/27-01:10:05.129788 261384        Options.verify_sst_unique_id_in_manifest: 1
+2025/07/27-01:10:05.129789 261384                                     Options.env: 0x56044710da90
+2025/07/27-01:10:05.129799 261384                                      Options.fs: PosixFileSystem
+2025/07/27-01:10:05.129801 261384                                Options.info_log: 0x560447115de0
+2025/07/27-01:10:05.129802 261384                Options.max_file_opening_threads: 16
+2025/07/27-01:10:05.129803 261384                              Options.statistics: (nil)
+2025/07/27-01:10:05.129804 261384                               Options.use_fsync: 0
+2025/07/27-01:10:05.129805 261384                       Options.max_log_file_size: 0
+2025/07/27-01:10:05.129805 261384                  Options.max_manifest_file_size: 1073741824
+2025/07/27-01:10:05.129806 261384                   Options.log_file_time_to_roll: 0
+2025/07/27-01:10:05.129806 261384                       Options.keep_log_file_num: 1000
+2025/07/27-01:10:05.129807 261384                    Options.recycle_log_file_num: 0
+2025/07/27-01:10:05.129807 261384                         Options.allow_fallocate: 1
+2025/07/27-01:10:05.129808 261384                        Options.allow_mmap_reads: 0
+2025/07/27-01:10:05.129808 261384                       Options.allow_mmap_writes: 0
+2025/07/27-01:10:05.129809 261384                        Options.use_direct_reads: 0
+2025/07/27-01:10:05.129809 261384                        Options.use_direct_io_for_flush_and_compaction: 0
+2025/07/27-01:10:05.129810 261384          Options.create_missing_column_families: 1
+2025/07/27-01:10:05.129810 261384                              Options.db_log_dir: 
+2025/07/27-01:10:05.129811 261384                                 Options.wal_dir: 
+2025/07/27-01:10:05.129811 261384                Options.table_cache_numshardbits: 6
+2025/07/27-01:10:05.129811 261384                         Options.WAL_ttl_seconds: 0
+2025/07/27-01:10:05.129812 261384                       Options.WAL_size_limit_MB: 0
+2025/07/27-01:10:05.129812 261384                        Options.max_write_batch_group_size_bytes: 1048576
+2025/07/27-01:10:05.129813 261384             Options.manifest_preallocation_size: 4194304
+2025/07/27-01:10:05.129814 261384                     Options.is_fd_close_on_exec: 1
+2025/07/27-01:10:05.129814 261384                   Options.advise_random_on_open: 1
+2025/07/27-01:10:05.129814 261384                    Options.db_write_buffer_size: 0
+2025/07/27-01:10:05.129815 261384                    Options.write_buffer_manager: 0x5604471f46c0
+2025/07/27-01:10:05.129815 261384         Options.access_hint_on_compaction_start: 1
+2025/07/27-01:10:05.129816 261384           Options.random_access_max_buffer_size: 1048576
+2025/07/27-01:10:05.129816 261384                      Options.use_adaptive_mutex: 0
+2025/07/27-01:10:05.129817 261384                            Options.rate_limiter: (nil)
+2025/07/27-01:10:05.129818 261384     Options.sst_file_manager.rate_bytes_per_sec: 0
+2025/07/27-01:10:05.129819 261384                       Options.wal_recovery_mode: 2
+2025/07/27-01:10:05.129819 261384                  Options.enable_thread_tracking: 0
+2025/07/27-01:10:05.129822 261384                  Options.enable_pipelined_write: 0
+2025/07/27-01:10:05.129823 261384                  Options.unordered_write: 0
+2025/07/27-01:10:05.129823 261384         Options.allow_concurrent_memtable_write: 1
+2025/07/27-01:10:05.129824 261384      Options.enable_write_thread_adaptive_yield: 1
+2025/07/27-01:10:05.129824 261384             Options.write_thread_max_yield_usec: 100
+2025/07/27-01:10:05.129825 261384            Options.write_thread_slow_yield_usec: 3
+2025/07/27-01:10:05.129825 261384                               Options.row_cache: None
+2025/07/27-01:10:05.129826 261384                              Options.wal_filter: None
+2025/07/27-01:10:05.129827 261384             Options.avoid_flush_during_recovery: 0
+2025/07/27-01:10:05.129827 261384             Options.allow_ingest_behind: 0
+2025/07/27-01:10:05.129828 261384             Options.two_write_queues: 0
+2025/07/27-01:10:05.129828 261384             Options.manual_wal_flush: 0
+2025/07/27-01:10:05.129829 261384             Options.wal_compression: 0
+2025/07/27-01:10:05.129829 261384             Options.atomic_flush: 0
+2025/07/27-01:10:05.129829 261384             Options.avoid_unnecessary_blocking_io: 0
+2025/07/27-01:10:05.129830 261384                 Options.persist_stats_to_disk: 0
+2025/07/27-01:10:05.129830 261384                 Options.write_dbid_to_manifest: 0
+2025/07/27-01:10:05.129831 261384                 Options.log_readahead_size: 0
+2025/07/27-01:10:05.129831 261384                 Options.file_checksum_gen_factory: Unknown
+2025/07/27-01:10:05.129832 261384                 Options.best_efforts_recovery: 0
+2025/07/27-01:10:05.129832 261384                Options.max_bgerror_resume_count: 2147483647
+2025/07/27-01:10:05.129833 261384            Options.bgerror_resume_retry_interval: 1000000
+2025/07/27-01:10:05.129833 261384             Options.allow_data_in_errors: 0
+2025/07/27-01:10:05.129834 261384             Options.db_host_id: __hostname__
+2025/07/27-01:10:05.129834 261384             Options.enforce_single_del_contracts: true
+2025/07/27-01:10:05.129835 261384             Options.max_background_jobs: 16
+2025/07/27-01:10:05.129835 261384             Options.max_background_compactions: -1
+2025/07/27-01:10:05.129836 261384             Options.max_subcompactions: 1
+2025/07/27-01:10:05.129836 261384             Options.avoid_flush_during_shutdown: 0
+2025/07/27-01:10:05.129837 261384           Options.writable_file_max_buffer_size: 1048576
+2025/07/27-01:10:05.129837 261384             Options.delayed_write_rate : 16777216
+2025/07/27-01:10:05.129838 261384             Options.max_total_wal_size: 4294967296
+2025/07/27-01:10:05.129838 261384             Options.delete_obsolete_files_period_micros: 21600000000
+2025/07/27-01:10:05.129839 261384                   Options.stats_dump_period_sec: 600
+2025/07/27-01:10:05.129839 261384                 Options.stats_persist_period_sec: 600
+2025/07/27-01:10:05.129840 261384                 Options.stats_history_buffer_size: 1048576
+2025/07/27-01:10:05.129840 261384                          Options.max_open_files: -1
+2025/07/27-01:10:05.129840 261384                          Options.bytes_per_sync: 0
+2025/07/27-01:10:05.129841 261384                      Options.wal_bytes_per_sync: 0
+2025/07/27-01:10:05.129841 261384                   Options.strict_bytes_per_sync: 0
+2025/07/27-01:10:05.129842 261384       Options.compaction_readahead_size: 2097152
+2025/07/27-01:10:05.129842 261384                  Options.max_background_flushes: -1
+2025/07/27-01:10:05.129843 261384 Options.daily_offpeak_time_utc: 
+2025/07/27-01:10:05.129843 261384 Compression algorithms supported:
+2025/07/27-01:10:05.129845 261384 	kZSTDNotFinalCompression supported: 0
+2025/07/27-01:10:05.129846 261384 	kZSTD supported: 0
+2025/07/27-01:10:05.129847 261384 	kXpressCompression supported: 0
+2025/07/27-01:10:05.129847 261384 	kLZ4HCCompression supported: 1
+2025/07/27-01:10:05.129848 261384 	kLZ4Compression supported: 1
+2025/07/27-01:10:05.129849 261384 	kBZip2Compression supported: 0
+2025/07/27-01:10:05.129851 261384 	kZlibCompression supported: 0
+2025/07/27-01:10:05.129851 261384 	kSnappyCompression supported: 0
+2025/07/27-01:10:05.129875 261384 Fast CRC32 supported: Not supported on x86
+2025/07/27-01:10:05.129876 261384 DMutex implementation: pthread_mutex_t
+2025/07/27-01:10:05.135225 261384 [db/db_impl/db_impl_open.cc:325] Creating manifest 1 
+2025/07/27-01:10:05.141389 261384 [db/version_set.cc:5941] Recovering from manifest file: test-ledger/rocksdb/MANIFEST-000001
+2025/07/27-01:10:05.141974 261384 [db/column_family.cc:616] --------------- Options for column family [default]:
+2025/07/27-01:10:05.141991 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.141992 261384           Options.merge_operator: None
+2025/07/27-01:10:05.141993 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.141993 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.141994 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.141995 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.141995 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.142035 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x5604471f1dc0)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x5604471eb690
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.142036 261384        Options.write_buffer_size: 67108864
+2025/07/27-01:10:05.142037 261384  Options.max_write_buffer_number: 2
+2025/07/27-01:10:05.142038 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.142038 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.142039 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.142039 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.142040 261384             Options.num_levels: 7
+2025/07/27-01:10:05.142040 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.142040 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.142041 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.142041 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.142042 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.142043 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.142043 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.142043 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.142044 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.142044 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.142054 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.142055 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.142058 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.142059 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.142059 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.142060 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.142060 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.142061 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.142061 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.142062 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.142062 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.142063 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.142063 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.142064 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.142064 261384                   Options.target_file_size_base: 67108864
+2025/07/27-01:10:05.142065 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.142065 261384                Options.max_bytes_for_level_base: 268435456
+2025/07/27-01:10:05.142066 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.142066 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.142068 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.142068 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.142069 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.142069 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.142070 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.142070 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.142071 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.142071 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.142072 261384                    Options.max_compaction_bytes: 1677721600
+2025/07/27-01:10:05.142072 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.142073 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.142074 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.142075 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.142075 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.142077 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.142078 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.142079 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.142079 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.142080 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.142080 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.142081 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.142082 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.142082 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.142083 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.142091 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.142092 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.142092 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.142093 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.142095 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.142096 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.142096 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.142097 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.142097 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.142098 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.142098 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.142098 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.142099 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.142099 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.142100 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.142100 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.142101 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.142101 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.142102 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.142102 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.142103 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.142103 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.142104 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.142104 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.142105 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.142106 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.142106 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.142107 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.145070 261384 [db/version_set.cc:5984] Recovered from manifest file:test-ledger/rocksdb/MANIFEST-000001 succeeded,manifest_file_number is 1, next_file_number is 3, last_sequence is 0, log_number is 0,prev_log_number is 0,max_column_family is 0,min_log_number_to_keep is 0
+2025/07/27-01:10:05.145082 261384 [db/version_set.cc:5999] Column family [default] (ID 0), log number is 0
+2025/07/27-01:10:05.145125 261384 [db/db_impl/db_impl_open.cc:646] DB ID: 3c4721f4-0959-4ae9-89ff-2340cad35c78
+2025/07/27-01:10:05.145318 261384 [db/version_set.cc:5438] Creating manifest 5
+2025/07/27-01:10:05.149035 261384 [db/column_family.cc:616] --------------- Options for column family [meta]:
+2025/07/27-01:10:05.149045 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.149046 261384           Options.merge_operator: None
+2025/07/27-01:10:05.149047 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.149048 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.149048 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.149048 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.149049 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.149074 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x5604471199d0)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x560447119cc0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.149075 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.149076 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.149077 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.149077 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.149078 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.149078 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.149079 261384             Options.num_levels: 7
+2025/07/27-01:10:05.149079 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.149080 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.149080 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.149081 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.149081 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.149082 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.149082 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.149083 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.149083 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.149084 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.149085 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.149085 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.149086 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.149086 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.149087 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.149087 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.149088 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.149088 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.149089 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.149089 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.149090 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.149090 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.149091 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.149091 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.149091 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.149092 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.149092 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.149093 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.149093 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.149095 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.149096 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.149096 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.149096 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.149097 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.149097 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.149098 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.149098 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.149099 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.149099 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.149100 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.149100 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.149101 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.149101 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.149103 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.149104 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.149105 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.149105 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.149106 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.149106 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.149107 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.149108 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.149108 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.149109 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.149115 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.149115 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.149116 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.149116 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.149117 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.149118 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.149118 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.149118 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.149119 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.149119 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.149120 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.149120 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.149121 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.149121 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.149122 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.149122 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.149123 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.149123 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.149124 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.149124 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.149125 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.149125 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.149126 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.149126 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.149127 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.149127 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.149128 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.149128 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.149264 261384 [db/db_impl/db_impl.cc:3635] Created column family [meta] (ID 1)
+2025/07/27-01:10:05.150812 261384 [db/column_family.cc:616] --------------- Options for column family [dead_slots]:
+2025/07/27-01:10:05.150825 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.150826 261384           Options.merge_operator: None
+2025/07/27-01:10:05.150827 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.150828 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.150828 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.150829 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.150829 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.150849 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x56044712e6b0)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x56044712e9a0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.150851 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.150851 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.150852 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.150853 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.150853 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.150854 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.150854 261384             Options.num_levels: 7
+2025/07/27-01:10:05.150855 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.150855 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.150855 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.150856 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.150856 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.150857 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.150857 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.150858 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.150858 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.150859 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.150860 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.150860 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.150861 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.150862 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.150862 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.150862 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.150863 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.150863 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.150864 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.150864 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.150865 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.150865 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.150866 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.150866 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.150867 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.150867 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.150868 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.150868 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.150869 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.150870 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.150871 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.150871 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.150872 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.150872 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.150873 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.150873 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.150874 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.150874 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.150874 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.150875 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.150876 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.150876 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.150877 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.150879 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.150880 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.150880 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.150881 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.150881 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.150882 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.150882 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.150883 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.150883 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.150884 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.150889 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.150890 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.150890 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.150891 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.150891 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.150892 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.150892 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.150893 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.150893 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.150893 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.150894 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.150894 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.150895 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.150895 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.150896 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.150896 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.150897 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.150897 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.150898 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.150898 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.150899 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.150899 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.150900 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.150900 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.150901 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.150901 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.150902 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.150902 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.150980 261384 [db/db_impl/db_impl.cc:3635] Created column family [dead_slots] (ID 2)
+2025/07/27-01:10:05.151752 261384 [db/column_family.cc:616] --------------- Options for column family [duplicate_slots]:
+2025/07/27-01:10:05.151759 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.151760 261384           Options.merge_operator: None
+2025/07/27-01:10:05.151761 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.151762 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.151762 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.151763 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.151763 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.151789 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x560447135830)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x560447135b60
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.151789 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.151790 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.151791 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.151792 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.151792 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.151793 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.151793 261384             Options.num_levels: 7
+2025/07/27-01:10:05.151794 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.151794 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.151794 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.151795 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.151795 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.151796 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.151796 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.151797 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.151797 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.151798 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.151799 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.151799 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.151800 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.151801 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.151801 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.151802 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.151802 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.151803 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.151803 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.151804 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.151804 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.151804 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.151805 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.151805 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.151806 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.151806 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.151807 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.151807 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.151808 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.151809 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.151810 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.151810 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.151811 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.151811 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.151811 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.151812 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.151812 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.151813 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.151813 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.151814 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.151814 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.151815 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.151815 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.151817 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.151818 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.151818 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.151819 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.151819 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.151820 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.151820 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.151821 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.151822 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.151822 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.151825 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.151826 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.151826 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.151827 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.151827 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.151828 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.151828 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.151829 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.151829 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.151830 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.151830 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.151831 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.151831 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.151832 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.151832 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.151833 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.151833 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.151834 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.151834 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.151834 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.151835 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.151835 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.151836 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.151837 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.151837 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.151838 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.151838 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.151839 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.151895 261384 [db/db_impl/db_impl.cc:3635] Created column family [duplicate_slots] (ID 3)
+2025/07/27-01:10:05.152463 261384 [db/column_family.cc:616] --------------- Options for column family [erasure_meta]:
+2025/07/27-01:10:05.152468 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.152468 261384           Options.merge_operator: None
+2025/07/27-01:10:05.152469 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.152469 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.152470 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.152470 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.152471 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.152488 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x56044713ca30)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x56044713cd60
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.152490 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.152491 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.152491 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.152492 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.152492 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.152493 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.152493 261384             Options.num_levels: 7
+2025/07/27-01:10:05.152494 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.152494 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.152494 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.152495 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.152495 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.152496 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.152496 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.152497 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.152497 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.152498 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.152498 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.152499 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.152500 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.152500 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.152500 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.152501 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.152501 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.152502 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.152502 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.152503 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.152503 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.152504 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.152504 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.152505 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.152505 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.152505 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.152506 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.152506 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.152507 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.152508 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.152508 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.152509 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.152509 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.152510 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.152510 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.152511 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.152511 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.152512 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.152512 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.152513 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.152513 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.152514 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.152514 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.152515 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.152516 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.152516 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.152517 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.152517 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.152518 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.152518 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.152519 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.152519 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.152520 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.152522 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.152522 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.152523 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.152523 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.152524 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.152524 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.152525 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.152525 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.152526 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.152526 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.152527 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.152527 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.152528 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.152528 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.152529 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.152529 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.152530 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.152530 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.152530 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.152531 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.152531 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.152532 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.152532 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.152533 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.152533 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.152534 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.152534 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.152535 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.152570 261384 [db/db_impl/db_impl.cc:3635] Created column family [erasure_meta] (ID 4)
+2025/07/27-01:10:05.153136 261384 [db/column_family.cc:616] --------------- Options for column family [orphans]:
+2025/07/27-01:10:05.153141 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.153142 261384           Options.merge_operator: None
+2025/07/27-01:10:05.153143 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.153143 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.153144 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.153144 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.153145 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.153159 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x5604471805b0)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x5604471808e0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.153161 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.153161 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.153162 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.153162 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.153163 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.153163 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.153164 261384             Options.num_levels: 7
+2025/07/27-01:10:05.153164 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.153165 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.153165 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.153166 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.153166 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.153167 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.153167 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.153168 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.153168 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.153169 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.153169 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.153169 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.153170 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.153171 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.153171 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.153172 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.153172 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.153172 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.153173 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.153173 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.153174 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.153174 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.153175 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.153175 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.153176 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.153176 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.153177 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.153177 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.153178 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.153179 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.153179 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.153180 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.153180 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.153181 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.153181 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.153182 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.153182 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.153183 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.153183 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.153184 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.153184 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.153185 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.153185 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.153186 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.153187 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.153187 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.153188 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.153188 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.153189 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.153189 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.153190 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.153190 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.153191 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.153192 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.153193 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.153193 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.153194 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.153195 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.153195 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.153196 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.153196 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.153196 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.153197 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.153197 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.153198 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.153198 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.153199 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.153199 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.153200 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.153200 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.153201 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.153201 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.153202 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.153202 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.153203 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.153203 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.153204 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.153204 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.153205 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.153205 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.153206 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.153238 261384 [db/db_impl/db_impl.cc:3635] Created column family [orphans] (ID 5)
+2025/07/27-01:10:05.153834 261384 [db/column_family.cc:616] --------------- Options for column family [bank_hashes]:
+2025/07/27-01:10:05.153838 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.153839 261384           Options.merge_operator: None
+2025/07/27-01:10:05.153840 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.153841 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.153841 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.153842 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.153842 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.153863 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x5604471877b0)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x560447187ae0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.153864 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.153865 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.153866 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.153866 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.153867 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.153867 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.153868 261384             Options.num_levels: 7
+2025/07/27-01:10:05.153868 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.153868 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.153869 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.153869 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.153870 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.153870 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.153871 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.153871 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.153872 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.153872 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.153873 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.153873 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.153874 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.153874 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.153874 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.153875 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.153875 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.153876 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.153876 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.153877 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.153877 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.153878 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.153878 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.153879 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.153879 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.153880 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.153880 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.153881 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.153881 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.153882 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.153883 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.153883 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.153884 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.153884 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.153885 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.153885 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.153885 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.153886 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.153886 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.153887 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.153887 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.153888 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.153888 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.153889 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.153890 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.153890 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.153891 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.153891 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.153892 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.153892 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.153893 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.153893 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.153894 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.153896 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.153896 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.153897 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.153897 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.153898 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.153898 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.153899 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.153899 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.153899 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.153900 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.153900 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.153901 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.153901 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.153902 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.153902 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.153903 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.153903 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.153904 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.153904 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.153905 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.153905 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.153906 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.153906 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.153907 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.153907 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.153908 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.153908 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.153909 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.153940 261384 [db/db_impl/db_impl.cc:3635] Created column family [bank_hashes] (ID 6)
+2025/07/27-01:10:05.154498 261384 [db/column_family.cc:616] --------------- Options for column family [root]:
+2025/07/27-01:10:05.154502 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.154503 261384           Options.merge_operator: None
+2025/07/27-01:10:05.154504 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.154504 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.154505 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.154505 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.154506 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.154518 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x56044718e9b0)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x56044718ece0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.154519 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.154520 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.154520 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.154521 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.154521 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.154522 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.154522 261384             Options.num_levels: 7
+2025/07/27-01:10:05.154523 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.154523 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.154524 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.154524 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.154525 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.154525 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.154525 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.154526 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.154526 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.154527 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.154527 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.154528 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.154528 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.154529 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.154529 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.154530 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.154530 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.154531 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.154531 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.154532 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.154532 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.154532 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.154533 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.154533 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.154534 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.154534 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.154535 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.154535 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.154536 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.154537 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.154537 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.154538 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.154538 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.154539 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.154539 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.154540 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.154540 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.154541 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.154541 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.154541 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.154542 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.154542 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.154543 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.154544 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.154544 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.154545 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.154545 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.154546 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.154546 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.154547 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.154547 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.154548 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.154548 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.154550 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.154550 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.154551 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.154551 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.154552 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.154552 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.154553 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.154553 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.154554 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.154554 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.154555 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.154555 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.154556 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.154556 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.154557 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.154557 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.154558 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.154558 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.154559 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.154559 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.154559 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.154560 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.154560 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.154561 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.154562 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.154562 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.154562 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.154563 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.154591 261384 [db/db_impl/db_impl.cc:3635] Created column family [root] (ID 7)
+2025/07/27-01:10:05.155134 261384 [db/column_family.cc:616] --------------- Options for column family [index]:
+2025/07/27-01:10:05.155138 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.155139 261384           Options.merge_operator: None
+2025/07/27-01:10:05.155140 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.155141 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.155141 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.155142 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.155142 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.155155 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x560447195bb0)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x560447195ee0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.155156 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.155156 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.155157 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.155158 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.155158 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.155158 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.155159 261384             Options.num_levels: 7
+2025/07/27-01:10:05.155159 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.155160 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.155160 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.155161 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.155161 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.155162 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.155162 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.155163 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.155163 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.155164 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.155164 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.155165 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.155165 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.155166 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.155166 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.155167 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.155167 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.155167 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.155168 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.155168 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.155169 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.155169 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.155170 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.155170 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.155171 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.155171 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.155172 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.155172 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.155173 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.155174 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.155174 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.155175 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.155175 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.155176 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.155176 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.155177 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.155177 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.155178 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.155178 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.155179 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.155179 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.155180 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.155180 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.155181 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.155181 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.155182 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.155182 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.155183 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.155183 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.155184 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.155185 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.155185 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.155186 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.155187 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.155188 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.155188 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.155189 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.155189 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.155190 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.155190 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.155191 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.155191 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.155192 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.155192 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.155192 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.155193 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.155193 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.155194 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.155194 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.155195 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.155195 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.155196 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.155196 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.155197 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.155197 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.155198 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.155198 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.155199 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.155199 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.155200 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.155201 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.155229 261384 [db/db_impl/db_impl.cc:3635] Created column family [index] (ID 8)
+2025/07/27-01:10:05.155762 261384 [db/column_family.cc:616] --------------- Options for column family [data_shred]:
+2025/07/27-01:10:05.155765 261384               Options.comparator: leveldb.BytewiseComparator
+2025/07/27-01:10:05.155766 261384           Options.merge_operator: None
+2025/07/27-01:10:05.155767 261384        Options.compaction_filter: None
+2025/07/27-01:10:05.155768 261384        Options.compaction_filter_factory: None
+2025/07/27-01:10:05.155768 261384  Options.sst_partitioner_factory: None
+2025/07/27-01:10:05.155769 261384         Options.memtable_factory: SkipListFactory
+2025/07/27-01:10:05.155769 261384            Options.table_factory: BlockBasedTable
+2025/07/27-01:10:05.155788 261384            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x560447113840)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 4
+  no_block_cache: 0
+  block_cache: 0x560447126f70
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 33554432
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+    low_pri_pool_ratio: 0.000
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+  num_file_reads_for_auto_readahead: 2
+2025/07/27-01:10:05.155789 261384        Options.write_buffer_size: 268435456
+2025/07/27-01:10:05.155789 261384  Options.max_write_buffer_number: 8
+2025/07/27-01:10:05.155790 261384          Options.compression: NoCompression
+2025/07/27-01:10:05.155790 261384                  Options.bottommost_compression: Disabled
+2025/07/27-01:10:05.155791 261384       Options.prefix_extractor: nullptr
+2025/07/27-01:10:05.155791 261384   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/07/27-01:10:05.155792 261384             Options.num_levels: 7
+2025/07/27-01:10:05.155792 261384        Options.min_write_buffer_number_to_merge: 1
+2025/07/27-01:10:05.155793 261384     Options.max_write_buffer_number_to_maintain: 0
+2025/07/27-01:10:05.155793 261384     Options.max_write_buffer_size_to_maintain: 0
+2025/07/27-01:10:05.155794 261384            Options.bottommost_compression_opts.window_bits: -14
+2025/07/27-01:10:05.155794 261384                  Options.bottommost_compression_opts.level: 32767
+2025/07/27-01:10:05.155795 261384               Options.bottommost_compression_opts.strategy: 0
+2025/07/27-01:10:05.155795 261384         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.155796 261384         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.155796 261384         Options.bottommost_compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.155797 261384                  Options.bottommost_compression_opts.enabled: false
+2025/07/27-01:10:05.155797 261384         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.155798 261384         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.155798 261384            Options.compression_opts.window_bits: -14
+2025/07/27-01:10:05.155799 261384                  Options.compression_opts.level: 32767
+2025/07/27-01:10:05.155799 261384               Options.compression_opts.strategy: 0
+2025/07/27-01:10:05.155800 261384         Options.compression_opts.max_dict_bytes: 0
+2025/07/27-01:10:05.155800 261384         Options.compression_opts.zstd_max_train_bytes: 0
+2025/07/27-01:10:05.155800 261384         Options.compression_opts.use_zstd_dict_trainer: true
+2025/07/27-01:10:05.155801 261384         Options.compression_opts.parallel_threads: 1
+2025/07/27-01:10:05.155801 261384                  Options.compression_opts.enabled: false
+2025/07/27-01:10:05.155802 261384         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/07/27-01:10:05.155802 261384      Options.level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.155803 261384          Options.level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.155803 261384              Options.level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.155804 261384                   Options.target_file_size_base: 107374182
+2025/07/27-01:10:05.155804 261384             Options.target_file_size_multiplier: 1
+2025/07/27-01:10:05.155805 261384                Options.max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.155805 261384 Options.level_compaction_dynamic_level_bytes: 1
+2025/07/27-01:10:05.155806 261384          Options.max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.155807 261384 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/07/27-01:10:05.155807 261384 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/07/27-01:10:05.155808 261384 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/07/27-01:10:05.155808 261384 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/07/27-01:10:05.155809 261384 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/07/27-01:10:05.155809 261384 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/07/27-01:10:05.155810 261384 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/07/27-01:10:05.155810 261384       Options.max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.155811 261384                    Options.max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.155811 261384   Options.ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.155812 261384                        Options.arena_block_size: 1048576
+2025/07/27-01:10:05.155812 261384   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.155813 261384   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.155813 261384                Options.disable_auto_compactions: 0
+2025/07/27-01:10:05.155814 261384                        Options.compaction_style: kCompactionStyleLevel
+2025/07/27-01:10:05.155814 261384                          Options.compaction_pri: kMinOverlappingRatio
+2025/07/27-01:10:05.155815 261384 Options.compaction_options_universal.size_ratio: 1
+2025/07/27-01:10:05.155815 261384 Options.compaction_options_universal.min_merge_width: 2
+2025/07/27-01:10:05.155816 261384 Options.compaction_options_universal.max_merge_width: 4294967295
+2025/07/27-01:10:05.155816 261384 Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/07/27-01:10:05.155817 261384 Options.compaction_options_universal.compression_size_percent: -1
+2025/07/27-01:10:05.155817 261384 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/07/27-01:10:05.155818 261384 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/07/27-01:10:05.155818 261384 Options.compaction_options_fifo.allow_compaction: 0
+2025/07/27-01:10:05.155820 261384                   Options.table_properties_collectors: 
+2025/07/27-01:10:05.155820 261384                   Options.inplace_update_support: 0
+2025/07/27-01:10:05.155821 261384                 Options.inplace_update_num_locks: 10000
+2025/07/27-01:10:05.155821 261384               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/07/27-01:10:05.155822 261384               Options.memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.155822 261384   Options.memtable_huge_page_size: 0
+2025/07/27-01:10:05.155823 261384                           Options.bloom_locality: 0
+2025/07/27-01:10:05.155823 261384                    Options.max_successive_merges: 0
+2025/07/27-01:10:05.155824 261384                Options.optimize_filters_for_hits: 0
+2025/07/27-01:10:05.155824 261384                Options.paranoid_file_checks: 0
+2025/07/27-01:10:05.155825 261384                Options.force_consistency_checks: 1
+2025/07/27-01:10:05.155825 261384                Options.report_bg_io_stats: 0
+2025/07/27-01:10:05.155826 261384                               Options.ttl: 2592000
+2025/07/27-01:10:05.155826 261384          Options.periodic_compaction_seconds: 0
+2025/07/27-01:10:05.155827 261384                        Options.default_temperature: kUnknown
+2025/07/27-01:10:05.155827 261384  Options.preclude_last_level_data_seconds: 0
+2025/07/27-01:10:05.155828 261384    Options.preserve_internal_time_seconds: 0
+2025/07/27-01:10:05.155828 261384                       Options.enable_blob_files: false
+2025/07/27-01:10:05.155829 261384                           Options.min_blob_size: 0
+2025/07/27-01:10:05.155829 261384                          Options.blob_file_size: 268435456
+2025/07/27-01:10:05.155829 261384                   Options.blob_compression_type: NoCompression
+2025/07/27-01:10:05.155830 261384          Options.enable_blob_garbage_collection: false
+2025/07/27-01:10:05.155830 261384      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.155831 261384 Options.blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.155832 261384          Options.blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.155832 261384                Options.blob_file_starting_level: 0
+2025/07/27-01:10:05.155833 261384         Options.experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.155833 261384            Options.memtable_max_range_deletions: 0
+2025/07/27-01:10:05.155864 261384 [db/db_impl/db_impl.cc:3635] Created column family [data_shred] (ID 9)
+2025/07/27-01:10:05.156614 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.156657 261384 [db/db_impl/db_impl.cc:3635] Created column family [code_shred] (ID 10)
+2025/07/27-01:10:05.157225 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.157263 261384 [db/db_impl/db_impl.cc:3635] Created column family [transaction_status] (ID 11)
+2025/07/27-01:10:05.157862 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.157917 261384 [db/db_impl/db_impl.cc:3635] Created column family [address_signatures] (ID 12)
+2025/07/27-01:10:05.158438 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.158477 261384 [db/db_impl/db_impl.cc:3635] Created column family [transaction_memos] (ID 13)
+2025/07/27-01:10:05.158964 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.158994 261384 [db/db_impl/db_impl.cc:3635] Created column family [transaction_status_index] (ID 14)
+2025/07/27-01:10:05.159465 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.159493 261384 [db/db_impl/db_impl.cc:3635] Created column family [rewards] (ID 15)
+2025/07/27-01:10:05.160315 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.160349 261384 [db/db_impl/db_impl.cc:3635] Created column family [blocktime] (ID 16)
+2025/07/27-01:10:05.161323 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.161364 261384 [db/db_impl/db_impl.cc:3635] Created column family [perf_samples] (ID 17)
+2025/07/27-01:10:05.162293 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.162335 261384 [db/db_impl/db_impl.cc:3635] Created column family [block_height] (ID 18)
+2025/07/27-01:10:05.163409 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.163467 261384 [db/db_impl/db_impl.cc:3635] Created column family [program_costs] (ID 19)
+2025/07/27-01:10:05.164072 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.164106 261384 [db/db_impl/db_impl.cc:3635] Created column family [optimistic_slots] (ID 20)
+2025/07/27-01:10:05.164604 261384 [db/column_family.cc:621] 	(skipping printing options)
+2025/07/27-01:10:05.164633 261384 [db/db_impl/db_impl.cc:3635] Created column family [merkle_root_meta] (ID 21)
+2025/07/27-01:10:05.173580 261384 [db/db_impl/db_impl_open.cc:2156] SstFileManager instance 0x5604471273d0
+2025/07/27-01:10:05.173660 261384 DB pointer 0x5604471f47c0
+2025/07/27-01:10:05.175011 261443 [db/db_impl/db_impl.cc:1139] ------- DUMPING STATS -------
+2025/07/27-01:10:05.175095 261443 [db/db_impl/db_impl.cc:1141] 
+** DB Stats **
+Uptime(secs): 0.0 total, 0.0 interval
+Cumulative writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 GB, 0.00 MB/s
+Cumulative WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Cumulative stall: 00:00:0.000 H:M:S, 0.0 percent
+Interval writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+Write Stall (count): write-buffer-manager-limit-stops: 0
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471eb690#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 8.9e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
+
+** Compaction Stats [meta] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [meta] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x560447119cc0#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [meta] **
+
+** Compaction Stats [dead_slots] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [dead_slots] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x56044712e9a0#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [dead_slots] **
+
+** Compaction Stats [duplicate_slots] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [duplicate_slots] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x560447135b60#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 3.9e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [duplicate_slots] **
+
+** Compaction Stats [erasure_meta] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [erasure_meta] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x56044713cd60#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [erasure_meta] **
+
+** Compaction Stats [orphans] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [orphans] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471808e0#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [orphans] **
+
+** Compaction Stats [bank_hashes] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [bank_hashes] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x560447187ae0#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [bank_hashes] **
+
+** Compaction Stats [root] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [root] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x56044718ece0#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [root] **
+
+** Compaction Stats [index] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [index] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x560447195ee0#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [index] **
+
+** Compaction Stats [data_shred] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [data_shred] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x560447126f70#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [data_shred] **
+
+** Compaction Stats [code_shred] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [code_shred] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x560447117470#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [code_shred] **
+
+** Compaction Stats [transaction_status] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [transaction_status] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x56044719d070#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [transaction_status] **
+
+** Compaction Stats [address_signatures] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [address_signatures] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471a4290#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [address_signatures] **
+
+** Compaction Stats [transaction_memos] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [transaction_memos] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471ab520#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [transaction_memos] **
+
+** Compaction Stats [transaction_status_index] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [transaction_status_index] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471b2750#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [transaction_status_index] **
+
+** Compaction Stats [rewards] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [rewards] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471b9950#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [rewards] **
+
+** Compaction Stats [blocktime] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [blocktime] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471c0b50#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [blocktime] **
+
+** Compaction Stats [perf_samples] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [perf_samples] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471c7d50#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [perf_samples] **
+
+** Compaction Stats [block_height] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [block_height] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471cef50#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [block_height] **
+
+** Compaction Stats [program_costs] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [program_costs] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471d6150#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [program_costs] **
+
+** Compaction Stats [optimistic_slots] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [optimistic_slots] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471dd350#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2.1e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [optimistic_slots] **
+
+** Compaction Stats [merkle_root_meta] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sum      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [merkle_root_meta] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 0, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 0.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Write Stall (count): cf-l0-file-count-limit-delays-with-ongoing-compaction: 0, cf-l0-file-count-limit-stops-with-ongoing-compaction: 0, l0-file-count-limit-delays: 0, l0-file-count-limit-stops: 0, memtable-limit-delays: 0, memtable-limit-stops: 0, pending-compaction-bytes-delays: 0, pending-compaction-bytes-stops: 0, total-delays: 0, total-stops: 0
+Block cache LRUCache@0x5604471e4500#261384 capacity: 32.00 MB seed: 499741889 usage: 0.08 KB table_size: 1024 occupancy: 1 collections: 1 last_copies: 0 last_secs: 2e-05 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [merkle_root_meta] **
+2025/07/27-01:10:05.182603 261384 [db/db_impl/db_impl.cc:1242] SetOptions() on column family [transaction_status], inputs:
+2025/07/27-01:10:05.182611 261384 [db/db_impl/db_impl.cc:1246] periodic_compaction_seconds: 86400
+2025/07/27-01:10:05.182611 261384 [db/db_impl/db_impl.cc:1250] [transaction_status] SetOptions() succeeded
+2025/07/27-01:10:05.182612 261384 [options/cf_options.cc:1045]                         write_buffer_size: 268435456
+2025/07/27-01:10:05.182613 261384 [options/cf_options.cc:1048]                   max_write_buffer_number: 8
+2025/07/27-01:10:05.182614 261384 [options/cf_options.cc:1050]                          arena_block_size: 1048576
+2025/07/27-01:10:05.182614 261384 [options/cf_options.cc:1053]               memtable_prefix_bloom_ratio: 0.000000
+2025/07/27-01:10:05.182616 261384 [options/cf_options.cc:1055]               memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.182617 261384 [options/cf_options.cc:1057]                   memtable_huge_page_size: 0
+2025/07/27-01:10:05.182618 261384 [options/cf_options.cc:1060]                     max_successive_merges: 0
+2025/07/27-01:10:05.182618 261384 [options/cf_options.cc:1063]                  inplace_update_num_locks: 10000
+2025/07/27-01:10:05.182619 261384 [options/cf_options.cc:1066]                          prefix_extractor: nullptr
+2025/07/27-01:10:05.182619 261384 [options/cf_options.cc:1070]                  disable_auto_compactions: 0
+2025/07/27-01:10:05.182620 261384 [options/cf_options.cc:1072]       soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.182620 261384 [options/cf_options.cc:1074]       hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.182621 261384 [options/cf_options.cc:1076]        level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.182621 261384 [options/cf_options.cc:1078]            level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.182622 261384 [options/cf_options.cc:1080]                level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.182622 261384 [options/cf_options.cc:1082]                      max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.182623 261384 [options/cf_options.cc:1084]     ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.182623 261384 [options/cf_options.cc:1086]                     target_file_size_base: 107374182
+2025/07/27-01:10:05.182624 261384 [options/cf_options.cc:1088]               target_file_size_multiplier: 1
+2025/07/27-01:10:05.182625 261384 [options/cf_options.cc:1090]                  max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.182625 261384 [options/cf_options.cc:1092]            max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.182626 261384 [options/cf_options.cc:1094]                                       ttl: 2592000
+2025/07/27-01:10:05.182627 261384 [options/cf_options.cc:1096]               periodic_compaction_seconds: 86400
+2025/07/27-01:10:05.182628 261384 [options/cf_options.cc:1110] max_bytes_for_level_multiplier_additional: 1, 1, 1, 1, 1, 1, 1
+2025/07/27-01:10:05.182629 261384 [options/cf_options.cc:1112]         max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.182629 261384 [options/cf_options.cc:1114]          check_flush_compaction_key_order: 1
+2025/07/27-01:10:05.182630 261384 [options/cf_options.cc:1116]                      paranoid_file_checks: 0
+2025/07/27-01:10:05.182630 261384 [options/cf_options.cc:1118]                        report_bg_io_stats: 0
+2025/07/27-01:10:05.182631 261384 [options/cf_options.cc:1120]                               compression: 0
+2025/07/27-01:10:05.182631 261384 [options/cf_options.cc:1122]                        experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.182632 261384 [options/cf_options.cc:1125]          bottommost_file_compaction_delay: 0
+2025/07/27-01:10:05.182632 261384 [options/cf_options.cc:1129] compaction_options_universal.size_ratio : 1
+2025/07/27-01:10:05.182633 261384 [options/cf_options.cc:1131] compaction_options_universal.min_merge_width : 2
+2025/07/27-01:10:05.182633 261384 [options/cf_options.cc:1133] compaction_options_universal.max_merge_width : -1
+2025/07/27-01:10:05.182634 261384 [options/cf_options.cc:1135] compaction_options_universal.max_size_amplification_percent : 200
+2025/07/27-01:10:05.182635 261384 [options/cf_options.cc:1138] compaction_options_universal.compression_size_percent : -1
+2025/07/27-01:10:05.182635 261384 [options/cf_options.cc:1141] compaction_options_universal.stop_style : 1
+2025/07/27-01:10:05.182636 261384 [options/cf_options.cc:1143] compaction_options_universal.allow_trivial_move : 0
+2025/07/27-01:10:05.182636 261384 [options/cf_options.cc:1146] compaction_options_universal.incremental        : 0
+2025/07/27-01:10:05.182636 261384 [options/cf_options.cc:1150] compaction_options_fifo.max_table_files_size : 1073741824
+2025/07/27-01:10:05.182637 261384 [options/cf_options.cc:1152] compaction_options_fifo.allow_compaction : 0
+2025/07/27-01:10:05.182637 261384 [options/cf_options.cc:1156]                         enable_blob_files: false
+2025/07/27-01:10:05.182638 261384 [options/cf_options.cc:1158]                             min_blob_size: 0
+2025/07/27-01:10:05.182639 261384 [options/cf_options.cc:1160]                            blob_file_size: 268435456
+2025/07/27-01:10:05.182639 261384 [options/cf_options.cc:1162]                     blob_compression_type: NoCompression
+2025/07/27-01:10:05.182640 261384 [options/cf_options.cc:1164]            enable_blob_garbage_collection: false
+2025/07/27-01:10:05.182640 261384 [options/cf_options.cc:1166]        blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.182641 261384 [options/cf_options.cc:1168]   blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.182642 261384 [options/cf_options.cc:1170]            blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.182643 261384 [options/cf_options.cc:1172]                  blob_file_starting_level: 0
+2025/07/27-01:10:05.182643 261384 [options/cf_options.cc:1174]                    prepopulate_blob_cache: disable
+2025/07/27-01:10:05.182643 261384 [options/cf_options.cc:1178]                    last_level_temperature: 0
+2025/07/27-01:10:05.191952 261384 [db/db_impl/db_impl.cc:1242] SetOptions() on column family [address_signatures], inputs:
+2025/07/27-01:10:05.191967 261384 [db/db_impl/db_impl.cc:1246] periodic_compaction_seconds: 86400
+2025/07/27-01:10:05.191968 261384 [db/db_impl/db_impl.cc:1250] [address_signatures] SetOptions() succeeded
+2025/07/27-01:10:05.191969 261384 [options/cf_options.cc:1045]                         write_buffer_size: 268435456
+2025/07/27-01:10:05.191970 261384 [options/cf_options.cc:1048]                   max_write_buffer_number: 8
+2025/07/27-01:10:05.191971 261384 [options/cf_options.cc:1050]                          arena_block_size: 1048576
+2025/07/27-01:10:05.191971 261384 [options/cf_options.cc:1053]               memtable_prefix_bloom_ratio: 0.000000
+2025/07/27-01:10:05.191977 261384 [options/cf_options.cc:1055]               memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.191977 261384 [options/cf_options.cc:1057]                   memtable_huge_page_size: 0
+2025/07/27-01:10:05.191978 261384 [options/cf_options.cc:1060]                     max_successive_merges: 0
+2025/07/27-01:10:05.191978 261384 [options/cf_options.cc:1063]                  inplace_update_num_locks: 10000
+2025/07/27-01:10:05.191979 261384 [options/cf_options.cc:1066]                          prefix_extractor: nullptr
+2025/07/27-01:10:05.191980 261384 [options/cf_options.cc:1070]                  disable_auto_compactions: 0
+2025/07/27-01:10:05.191980 261384 [options/cf_options.cc:1072]       soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.191981 261384 [options/cf_options.cc:1074]       hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.191981 261384 [options/cf_options.cc:1076]        level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.191982 261384 [options/cf_options.cc:1078]            level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.191982 261384 [options/cf_options.cc:1080]                level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.191983 261384 [options/cf_options.cc:1082]                      max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.191983 261384 [options/cf_options.cc:1084]     ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.191984 261384 [options/cf_options.cc:1086]                     target_file_size_base: 107374182
+2025/07/27-01:10:05.191984 261384 [options/cf_options.cc:1088]               target_file_size_multiplier: 1
+2025/07/27-01:10:05.191985 261384 [options/cf_options.cc:1090]                  max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.191985 261384 [options/cf_options.cc:1092]            max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.191987 261384 [options/cf_options.cc:1094]                                       ttl: 2592000
+2025/07/27-01:10:05.191987 261384 [options/cf_options.cc:1096]               periodic_compaction_seconds: 86400
+2025/07/27-01:10:05.191989 261384 [options/cf_options.cc:1110] max_bytes_for_level_multiplier_additional: 1, 1, 1, 1, 1, 1, 1
+2025/07/27-01:10:05.191990 261384 [options/cf_options.cc:1112]         max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.191990 261384 [options/cf_options.cc:1114]          check_flush_compaction_key_order: 1
+2025/07/27-01:10:05.191991 261384 [options/cf_options.cc:1116]                      paranoid_file_checks: 0
+2025/07/27-01:10:05.191991 261384 [options/cf_options.cc:1118]                        report_bg_io_stats: 0
+2025/07/27-01:10:05.191992 261384 [options/cf_options.cc:1120]                               compression: 0
+2025/07/27-01:10:05.191992 261384 [options/cf_options.cc:1122]                        experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.191993 261384 [options/cf_options.cc:1125]          bottommost_file_compaction_delay: 0
+2025/07/27-01:10:05.191993 261384 [options/cf_options.cc:1129] compaction_options_universal.size_ratio : 1
+2025/07/27-01:10:05.191994 261384 [options/cf_options.cc:1131] compaction_options_universal.min_merge_width : 2
+2025/07/27-01:10:05.191994 261384 [options/cf_options.cc:1133] compaction_options_universal.max_merge_width : -1
+2025/07/27-01:10:05.191995 261384 [options/cf_options.cc:1135] compaction_options_universal.max_size_amplification_percent : 200
+2025/07/27-01:10:05.191995 261384 [options/cf_options.cc:1138] compaction_options_universal.compression_size_percent : -1
+2025/07/27-01:10:05.191996 261384 [options/cf_options.cc:1141] compaction_options_universal.stop_style : 1
+2025/07/27-01:10:05.191996 261384 [options/cf_options.cc:1143] compaction_options_universal.allow_trivial_move : 0
+2025/07/27-01:10:05.191997 261384 [options/cf_options.cc:1146] compaction_options_universal.incremental        : 0
+2025/07/27-01:10:05.191997 261384 [options/cf_options.cc:1150] compaction_options_fifo.max_table_files_size : 1073741824
+2025/07/27-01:10:05.191998 261384 [options/cf_options.cc:1152] compaction_options_fifo.allow_compaction : 0
+2025/07/27-01:10:05.191998 261384 [options/cf_options.cc:1156]                         enable_blob_files: false
+2025/07/27-01:10:05.191999 261384 [options/cf_options.cc:1158]                             min_blob_size: 0
+2025/07/27-01:10:05.191999 261384 [options/cf_options.cc:1160]                            blob_file_size: 268435456
+2025/07/27-01:10:05.192000 261384 [options/cf_options.cc:1162]                     blob_compression_type: NoCompression
+2025/07/27-01:10:05.192001 261384 [options/cf_options.cc:1164]            enable_blob_garbage_collection: false
+2025/07/27-01:10:05.192001 261384 [options/cf_options.cc:1166]        blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.192002 261384 [options/cf_options.cc:1168]   blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.192003 261384 [options/cf_options.cc:1170]            blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.192003 261384 [options/cf_options.cc:1172]                  blob_file_starting_level: 0
+2025/07/27-01:10:05.192004 261384 [options/cf_options.cc:1174]                    prepopulate_blob_cache: disable
+2025/07/27-01:10:05.192004 261384 [options/cf_options.cc:1178]                    last_level_temperature: 0
+2025/07/27-01:10:05.200933 261384 [db/db_impl/db_impl.cc:1242] SetOptions() on column family [transaction_memos], inputs:
+2025/07/27-01:10:05.200942 261384 [db/db_impl/db_impl.cc:1246] periodic_compaction_seconds: 86400
+2025/07/27-01:10:05.200942 261384 [db/db_impl/db_impl.cc:1250] [transaction_memos] SetOptions() succeeded
+2025/07/27-01:10:05.200943 261384 [options/cf_options.cc:1045]                         write_buffer_size: 268435456
+2025/07/27-01:10:05.200944 261384 [options/cf_options.cc:1048]                   max_write_buffer_number: 8
+2025/07/27-01:10:05.200945 261384 [options/cf_options.cc:1050]                          arena_block_size: 1048576
+2025/07/27-01:10:05.200945 261384 [options/cf_options.cc:1053]               memtable_prefix_bloom_ratio: 0.000000
+2025/07/27-01:10:05.200947 261384 [options/cf_options.cc:1055]               memtable_whole_key_filtering: 0
+2025/07/27-01:10:05.200948 261384 [options/cf_options.cc:1057]                   memtable_huge_page_size: 0
+2025/07/27-01:10:05.200948 261384 [options/cf_options.cc:1060]                     max_successive_merges: 0
+2025/07/27-01:10:05.200949 261384 [options/cf_options.cc:1063]                  inplace_update_num_locks: 10000
+2025/07/27-01:10:05.200949 261384 [options/cf_options.cc:1066]                          prefix_extractor: nullptr
+2025/07/27-01:10:05.200950 261384 [options/cf_options.cc:1070]                  disable_auto_compactions: 0
+2025/07/27-01:10:05.200951 261384 [options/cf_options.cc:1072]       soft_pending_compaction_bytes_limit: 68719476736
+2025/07/27-01:10:05.200951 261384 [options/cf_options.cc:1074]       hard_pending_compaction_bytes_limit: 274877906944
+2025/07/27-01:10:05.200952 261384 [options/cf_options.cc:1076]        level0_file_num_compaction_trigger: 4
+2025/07/27-01:10:05.200952 261384 [options/cf_options.cc:1078]            level0_slowdown_writes_trigger: 20
+2025/07/27-01:10:05.200953 261384 [options/cf_options.cc:1080]                level0_stop_writes_trigger: 36
+2025/07/27-01:10:05.200953 261384 [options/cf_options.cc:1082]                      max_compaction_bytes: 2684354550
+2025/07/27-01:10:05.200954 261384 [options/cf_options.cc:1084]     ignore_max_compaction_bytes_for_input: true
+2025/07/27-01:10:05.200954 261384 [options/cf_options.cc:1086]                     target_file_size_base: 107374182
+2025/07/27-01:10:05.200955 261384 [options/cf_options.cc:1088]               target_file_size_multiplier: 1
+2025/07/27-01:10:05.200955 261384 [options/cf_options.cc:1090]                  max_bytes_for_level_base: 1073741824
+2025/07/27-01:10:05.200956 261384 [options/cf_options.cc:1092]            max_bytes_for_level_multiplier: 10.000000
+2025/07/27-01:10:05.200957 261384 [options/cf_options.cc:1094]                                       ttl: 2592000
+2025/07/27-01:10:05.200958 261384 [options/cf_options.cc:1096]               periodic_compaction_seconds: 86400
+2025/07/27-01:10:05.200959 261384 [options/cf_options.cc:1110] max_bytes_for_level_multiplier_additional: 1, 1, 1, 1, 1, 1, 1
+2025/07/27-01:10:05.200959 261384 [options/cf_options.cc:1112]         max_sequential_skip_in_iterations: 8
+2025/07/27-01:10:05.200960 261384 [options/cf_options.cc:1114]          check_flush_compaction_key_order: 1
+2025/07/27-01:10:05.200960 261384 [options/cf_options.cc:1116]                      paranoid_file_checks: 0
+2025/07/27-01:10:05.200961 261384 [options/cf_options.cc:1118]                        report_bg_io_stats: 0
+2025/07/27-01:10:05.200961 261384 [options/cf_options.cc:1120]                               compression: 0
+2025/07/27-01:10:05.200962 261384 [options/cf_options.cc:1122]                        experimental_mempurge_threshold: 0.000000
+2025/07/27-01:10:05.200962 261384 [options/cf_options.cc:1125]          bottommost_file_compaction_delay: 0
+2025/07/27-01:10:05.200963 261384 [options/cf_options.cc:1129] compaction_options_universal.size_ratio : 1
+2025/07/27-01:10:05.200963 261384 [options/cf_options.cc:1131] compaction_options_universal.min_merge_width : 2
+2025/07/27-01:10:05.200964 261384 [options/cf_options.cc:1133] compaction_options_universal.max_merge_width : -1
+2025/07/27-01:10:05.200964 261384 [options/cf_options.cc:1135] compaction_options_universal.max_size_amplification_percent : 200
+2025/07/27-01:10:05.200965 261384 [options/cf_options.cc:1138] compaction_options_universal.compression_size_percent : -1
+2025/07/27-01:10:05.200966 261384 [options/cf_options.cc:1141] compaction_options_universal.stop_style : 1
+2025/07/27-01:10:05.200966 261384 [options/cf_options.cc:1143] compaction_options_universal.allow_trivial_move : 0
+2025/07/27-01:10:05.200966 261384 [options/cf_options.cc:1146] compaction_options_universal.incremental        : 0
+2025/07/27-01:10:05.200967 261384 [options/cf_options.cc:1150] compaction_options_fifo.max_table_files_size : 1073741824
+2025/07/27-01:10:05.200967 261384 [options/cf_options.cc:1152] compaction_options_fifo.allow_compaction : 0
+2025/07/27-01:10:05.200968 261384 [options/cf_options.cc:1156]                         enable_blob_files: false
+2025/07/27-01:10:05.200969 261384 [options/cf_options.cc:1158]                             min_blob_size: 0
+2025/07/27-01:10:05.200969 261384 [options/cf_options.cc:1160]                            blob_file_size: 268435456
+2025/07/27-01:10:05.200970 261384 [options/cf_options.cc:1162]                     blob_compression_type: NoCompression
+2025/07/27-01:10:05.200970 261384 [options/cf_options.cc:1164]            enable_blob_garbage_collection: false
+2025/07/27-01:10:05.200971 261384 [options/cf_options.cc:1166]        blob_garbage_collection_age_cutoff: 0.250000
+2025/07/27-01:10:05.200972 261384 [options/cf_options.cc:1168]   blob_garbage_collection_force_threshold: 1.000000
+2025/07/27-01:10:05.200972 261384 [options/cf_options.cc:1170]            blob_compaction_readahead_size: 0
+2025/07/27-01:10:05.200973 261384 [options/cf_options.cc:1172]                  blob_file_starting_level: 0
+2025/07/27-01:10:05.200973 261384 [options/cf_options.cc:1174]                    prepopulate_blob_cache: disable
+2025/07/27-01:10:05.200974 261384 [options/cf_options.cc:1178]                    last_level_temperature: 0
+2025/07/27-01:10:05.205773 261384 [db/db_impl/db_impl.cc:485] Shutdown: canceling all background work
+2025/07/27-01:10:05.206565 261384 [db/db_impl/db_impl.cc:667] Shutdown complete
